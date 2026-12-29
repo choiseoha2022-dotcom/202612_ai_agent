@@ -1,0 +1,37 @@
+# 환경변수·인증 파일 (이메일 계정, 비밀번호, API 키 등 민감 정보)
+Ai-Agent/config/
+*.env
+.env.*
+!.env.example
+
+# 개인·업무 자료 (내용은 제외하고, 폴더 구조만 .gitkeep으로 올림)
+Ai-Agent/workspace/01_Daily_Briefing/email_reports/
+Ai-Agent/workspace/03_Reports/*
+!Ai-Agent/workspace/03_Reports/.gitkeep
+Ai-Agent/workspace/05_Accounting/*
+!Ai-Agent/workspace/05_Accounting/.gitkeep
+Ai-Agent/workspace/06_Kakao/*
+!Ai-Agent/workspace/06_Kakao/.gitkeep
+
+# 자동화 실행 기록·개인 설정
+.claude/skills/*/scripts/state.json
+.claude/settings.local.json
+
+# 설치·빌드 결과물
+node_modules/
+dist/
+*.log
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+
+# 인증 파일 (위치와 관계없이 제외)
+client.json
+credentials.json
+token.json
+*.pem
+
+# 파이썬
+.venv/
+__pycache__/
